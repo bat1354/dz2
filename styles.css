@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+}
+
+header, section, footer {
+  padding: 15px;
+}
+
+header, .intro, footer {
+  background: black;
+  color: white;
+}
+
+header, #items, .list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+a {
+  color: white;
+}
+
+#routes, #about, footer {
+  text-align: center;
+}
+
+.list {
+  justify-content: center;
+}
+
+.list span {
+  display: block;
+  width: 90px;
+  line-height: 90px;
+  border: 2px solid blue;
+}
+
+#about {
+  background: lightgray;
+  font-style: italic;
+}
+
+#items, .intro a {
+  background: blue;
+  color: white;
+}
+
+#items {
+  margin: 20px;
+}
+
+.intro a, #items a {
+  padding: 5px;
+  border: 1px solid white;
+}
